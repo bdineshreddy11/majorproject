@@ -1,0 +1,8 @@
+#pip install -r requirements.txt
+fastapi
+uvicorn
+torch
+torchvision
+timm
+pillow
+python-multipart

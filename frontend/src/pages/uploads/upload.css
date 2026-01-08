@@ -1,0 +1,174 @@
+.upload-root {
+    background: #f4f8fb;
+    font-family: "Inter", sans-serif;
+    color: #1f2933;
+}
+
+/* HERO */
+.upload-hero {
+    text-align: center;
+    padding: 30px 20px 16px 20px;
+    background: #e0f2fe;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.hero-content p {
+    max-width: 720px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* STEPS */
+.guided-steps {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    background: #f4f5f5;
+    padding: 4px 20px;
+    font-size: 25px;
+}
+
+.step {
+    text-align: center;
+    max-width: 220px;
+}
+
+.step span {
+    display: block;
+    font-size: 32px;
+    font-weight: 600;
+    color: #0e7490;
+    margin-bottom: 6px;
+}
+
+
+/* LAYOUT */
+.upload-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding: 80px 100px;
+}
+
+/* UPLOAD PANEL */
+.upload-panel {
+    background: #fff;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .12);
+}
+
+.panel-subtext {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.upload-zone {
+    border: 2px dashed #94a3b8;
+    border-radius: 16px;
+    padding: 36px;
+    text-align: center;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.upload-zone:hover {
+    background: #f0fdfa;
+    border-color: #6fa0e9;
+}
+
+.zone-icon {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.zone-text span {
+    display: block;
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+.file-confirm {
+    margin-top: 14px;
+    font-size: 14px;
+    color: #334155;
+}
+
+.primary-action {
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px;
+    background: #086188;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.primary-action:disabled {
+    opacity: .5;
+}
+
+/* INFO PANEL */
+.info-panel {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .08);
+}
+
+.rules {
+    margin-top: 16px;
+    line-height: 1.9;
+}
+
+.confidence-box {
+    margin-top: 20px;
+    background: #e6f4f1;
+    padding: 12px;
+    border-radius: 8px;
+    color: #065f46;
+    font-size: 14px;
+}
+
+/* VIDEO */
+.training-section {
+    background: #eef4f7;
+    padding: 120px 80px;
+}
+
+.training-container {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.training-video video {
+    width: 100%;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .15);
+}
+
+.video-caption {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #475569;
+}
+
+/* NOTE */
+.medical-note {
+    max-width: 900px;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 32px;
+    border-left: 6px solid #0f766e;
+    border-radius: 12px;
+}

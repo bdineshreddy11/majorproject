@@ -1,0 +1,89 @@
+# =========================
+# Python bytecode & cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments (HEAVY)
+# =========================
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# =========================
+# Package managers
+# =========================
+pip-wheel-metadata/
+pip-log.txt
+
+# =========================
+# Build & distribution (HEAVY)
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# IDE / Editor files
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS-specific files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# ML / Data Science (VERY HEAVY)
+# =========================
+data/
+dataset/
+datasets/
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.joblib
+*.pkl
+*.npz
+
+# =========================
+# Model outputs & results
+# =========================
+outputs/
+results/
+runs/
+logs/
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
